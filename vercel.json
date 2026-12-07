@@ -1,30 +1,14 @@
 {
-  "headers": [
+  "redirects": [
     {
       "source": "/downloads/AimXV2-Setup-2.0.exe",
-      "headers": [
-        {
-          "key": "Content-Disposition",
-          "value": "attachment; filename=\"AimXV2 Setup 2.0.exe\""
-        },
-        {
-          "key": "Content-Type",
-          "value": "application/octet-stream"
-        }
-      ]
+      "destination": "https://gofile.io/d/IgJonhJk",
+      "permanent": false
     },
     {
       "source": "/downloads/AimX-V1-Setup.exe",
-      "headers": [
-        {
-          "key": "Content-Disposition",
-          "value": "attachment; filename=\"AimX-V1-Setup.exe\""
-        },
-        {
-          "key": "Content-Type",
-          "value": "application/octet-stream"
-        }
-      ]
+      "destination": "https://gofile.io/d/IgJonhJk",
+      "permanent": false
     }
   ]
 }
